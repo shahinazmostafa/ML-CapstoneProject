@@ -1,0 +1,38 @@
+{
+  "dataset": {
+    "rows": 1112986,
+    "sites": 277,
+    "period": [
+      "2015-01-01",
+      "2025-12-31"
+    ]
+  },
+  "regression": {
+    "MSE": 0.19,
+    "RMSE": 0.4359,
+    "MAE": 0.3355,
+    "R2": 0.9304
+  },
+  "classification": [
+    {
+      "model": "Logistic Regression",
+      "accuracy": 0.9231,
+      "precision": 0.9591,
+      "recall": 0.852,
+      "f1": 0.9024,
+      "roc_auc": 0.983
+    },
+    {
+      "model": "Decision Tree (depth 4)",
+      "accuracy": 0.9207,
+      "precision": 0.8796,
+      "recall": 0.9385,
+      "f1": 0.9081,
+      "roc_auc": 0.9516
+    }
+  ],
+  "clustering": {
+    "K": 4,
+    "silhouette": 0.4075997769832611
+  }
+}
